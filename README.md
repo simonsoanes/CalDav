@@ -1,6 +1,6 @@
 # Nullify.CalDav
 
-A self-hosted, multi-user **CalDAV, CardDAV and SyncML server** for calendars, tasks, notes and contacts — in the spirit of Baïkal — built on .NET 10 and SQLite and designed to run in Docker on Linux behind a reverse proxy such as Caddy.
+A self-hosted, multi-user **CalDAV, CardDAV and SyncML server** for calendars, tasks, notes and contacts — in the spirit of Baïkal — built on .NET 11 and SQLite and designed to run in Docker on Linux behind a reverse proxy such as Caddy.
 
 - **Events** (`VEVENT`), **tasks** (`VTODO`) and **notes/journals** (`VJOURNAL`) over CalDAV
 - **Contacts** (vCard 3.0/4.0) over CardDAV
